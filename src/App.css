@@ -1,0 +1,79 @@
+/* 1. Global Styles for the Body */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #a8c0ff, #3f2b96);
+    color: #fff;
+    text-align: center;
+}
+
+/* 2. Weather App Container (The Card) */
+.weather-container {
+    background: rgba(255, 255, 255, 0.2); /* Translucent background */
+    -webkit-backdrop-filter: blur(10px); /* Frosted glass effect for Safari */
+    backdrop-filter: blur(10px); /* Frosted glass effect */
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    padding: 2.5em;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+    width: 90%;
+    max-width: 400px;
+}
+
+/* 3. Input and Button Styles */
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    justify-content: center;
+}
+
+.search-bar {
+    padding: 10px 15px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    border-radius: 25px;
+    outline: none;
+    flex-grow: 1;
+}
+
+.search-bar::placeholder {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.search-button {
+    padding: 10px 20px;
+    border: none;
+    background: #fff;
+    color: #3f2b96;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.search-button:hover {
+    background-color: #f0f0f0;
+}
+
+/* 4. Text and Data Display Styles */
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+}
+
+p {
+    font-size: 1rem;
+    margin: 5px 0;
+}
